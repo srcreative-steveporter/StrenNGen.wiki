@@ -1,0 +1,3 @@
+Welcome to the StrenNGen wiki!
+
+StrenGen WikiWikiWoo coming soon....
